@@ -5,38 +5,86 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support · Null Proof</title>
   <meta name="description" content="Support and contact for the Null Proof iOS game.">
+  <meta name="theme-color" content="#0B0E14">
+  <link rel="icon" type="image/png" href="presskit/app-icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
-  <header><a class="brand" href="./">NULL PROOF</a></header>
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <img class="brand-icon" src="presskit/app-icon.png" alt="" width="24" height="24">
+      <span>NULL PROOF</span>
+    </a>
+    <nav class="topnav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="press.html">Press Kit</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html" aria-current="page">Support</a>
+    </nav>
+  </header>
 
-  <h1>Support</h1>
-  <p class="meta">Questions, bug reports or purchase issues — we are happy to help.</p>
+  <div class="page-header">
+    <p class="eyebrow">Player Support</p>
+    <h1>Support</h1>
+    <p class="lead">Questions, bug reports or purchase issues — we are happy to help.</p>
+  </div>
 
-  <div class="card">
-    <strong>Contact:</strong> <a href="mailto:qbapolak@gmail.com?subject=Null%20Proof%20Support">qbapolak@gmail.com</a><br>
-    Please include your device model, iOS version and the app version (shown at the bottom of Settings).
+  <div class="card contact-card">
+    <div>
+      <strong>Direct contact:</strong> <a href="mailto:qbapolak@gmail.com?subject=Null%20Proof%20Support">qbapolak@gmail.com</a>
+      <p class="card-desc">Please include your device model, iOS version and the app version (shown at the bottom of Settings).</p>
+    </div>
+    <a class="btn primary" href="mailto:qbapolak@gmail.com?subject=Null%20Proof%20Support">Email Support</a>
   </div>
 
   <h2>Frequently asked questions</h2>
+  <div class="faq-grid">
+    <article class="faq-card">
+      <span class="card-index">01</span>
+      <h3>How do I restore my purchase?</h3>
+      <p>Open Settings in the app and tap <em>Restore Purchases</em>. Make sure you are signed in with the same Apple ID used for the purchase.</p>
+    </article>
 
-  <h3>How do I restore my purchase?</h3>
-  <p>Open Settings in the app and tap <em>Restore Purchases</em>. Make sure you are signed in with the same Apple ID used for the purchase.</p>
+    <article class="faq-card">
+      <span class="card-index">02</span>
+      <h3>My progress did not appear on my other device.</h3>
+      <p>Progress syncs through iCloud. Check that both devices use the same Apple ID and that iCloud is enabled for the app. Syncing can take a few minutes.</p>
+    </article>
 
-  <h3>My progress did not appear on my other device.</h3>
-  <p>Progress syncs through iCloud. Check that both devices use the same Apple ID and that iCloud is enabled for the app. Syncing can take a few minutes.</p>
+    <article class="faq-card">
+      <span class="card-index">03</span>
+      <h3>Leaderboards are not available.</h3>
+      <p>Leaderboards use Game Center. Sign in via iOS Settings → Game Center and reopen the app.</p>
+    </article>
 
-  <h3>Leaderboards are not available.</h3>
-  <p>Leaderboards use Game Center. Sign in via iOS Settings → Game Center and reopen the app.</p>
+    <article class="faq-card">
+      <span class="card-index">04</span>
+      <h3>How do I request a refund?</h3>
+      <p>Refunds are handled by Apple at <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.</p>
+    </article>
+  </div>
 
-  <h3>How do I request a refund?</h3>
-  <p>Refunds are handled by Apple at <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.</p>
+  <div class="callout">
+    <strong>Privacy.</strong> Null Proof has no ads, no tracking and no third-party SDKs. Read the full <a href="privacy.html">Privacy Policy</a>.
+  </div>
 
-  <h2>Privacy</h2>
-  <p>Null Proof has no ads, no tracking and no third-party SDKs. Read the full <a href="privacy.html">Privacy Policy</a>.</p>
-
-  <footer>NULL PROOF · <a href="./">HOME</a> · <a href="press.html">PRESS KIT</a> · <a href="privacy.html">PRIVACY</a></footer>
+  <footer class="site-footer">
+    <div class="footer-links">
+      <span>NULL PROOF</span>
+      <span>·</span>
+      <a href="index.html">Home</a>
+      <span>·</span>
+      <a href="press.html">Press Kit</a>
+      <span>·</span>
+      <a href="privacy.html">Privacy</a>
+      <span>·</span>
+      <a href="support.html">Support</a>
+      <span>·</span>
+      <a href="mailto:qbapolak@gmail.com">Contact</a>
+    </div>
+    <span class="footer-note">Zero ads · Zero tracking · Zero third-party SDKs</span>
+  </footer>
 </main>
 </body>
 </html>

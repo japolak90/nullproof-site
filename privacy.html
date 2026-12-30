@@ -5,103 +5,148 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy · Null Proof</title>
   <meta name="description" content="Privacy Policy for the Null Proof iOS game.">
+  <meta name="theme-color" content="#0B0E14">
+  <link rel="icon" type="image/png" href="presskit/app-icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
-  <header><a class="brand" href="./">NULL PROOF</a></header>
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <img class="brand-icon" src="presskit/app-icon.png" alt="" width="24" height="24">
+      <span>NULL PROOF</span>
+    </a>
+    <nav class="topnav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="press.html">Press Kit</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
 
-  <h1>Privacy Policy</h1>
-  <p class="meta">Effective date: December 28, 2026 · Applies to the Null Proof app for iPhone and iPad.</p>
+  <div class="prose-wrap">
+    <div class="page-header">
+      <p class="eyebrow">Data &amp; Privacy</p>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: December 28, 2026 · Applies to the Null Proof app for iPhone and iPad.</p>
+    </div>
 
-  <div class="card">
-    <strong>Summary.</strong> Null Proof does not collect, sell or share your personal data.
-    The app contains <strong>no ads</strong>, <strong>no analytics</strong>, <strong>no tracking</strong>
-    and <strong>no third-party SDKs</strong>. Your progress is stored on your device and, optionally,
-    in your own iCloud account. Game Center and In-App Purchases are provided by Apple.
+    <div class="card">
+      <strong>Summary.</strong> Null Proof does not collect, sell or share your personal data.
+      The app contains <strong>no ads</strong>, <strong>no analytics</strong>, <strong>no tracking</strong>
+      and <strong>no third-party SDKs</strong>. Your progress is stored on your device and, optionally,
+      in your own iCloud account. Game Center and In-App Purchases are provided by Apple.
+      <div class="badge-row">
+        <span class="badge-ok">No ads</span>
+        <span class="badge-ok">No analytics</span>
+        <span class="badge-ok">No tracking</span>
+        <span class="badge-ok">Zero 3rd-party SDKs</span>
+      </div>
+    </div>
+
+    <h2><span class="sec-num">01</span> Who we are</h2>
+    <p>
+      Null Proof is developed by an independent developer (“we”, “us”).
+      Contact: <a href="mailto:qbapolak@gmail.com">qbapolak@gmail.com</a>.
+    </p>
+
+    <h2><span class="sec-num">02</span> Data we collect</h2>
+    <p>
+      <strong>None.</strong> We do not operate any servers for the app, and the app does not send any
+      information to us or to any third party. We do not create user accounts, and we do not use
+      advertising identifiers (IDFA), fingerprinting, crash-reporting or analytics services.
+    </p>
+
+    <h2><span class="sec-num">03</span> Data stored on your device</h2>
+    <p>
+      To let you continue playing, the app saves game state locally on your device, for example:
+      solved levels, in-level notes, selected game mode, sound/haptics settings and leaderboard
+      eligibility flags. This data is kept in the app’s local storage (<code>UserDefaults</code>) and in the
+      iOS Keychain. It never leaves your device except through the Apple services described below.
+    </p>
+
+    <h2><span class="sec-num">04</span> Services provided by Apple</h2>
+    <div class="table-card table-scroll">
+      <table>
+        <thead>
+          <tr><th>Service</th><th>Purpose</th><th>Who processes the data</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>iCloud Key-Value Storage &amp; iCloud Keychain (optional)</td>
+            <td>Synchronising your game progress and mode flags between your own devices.</td>
+            <td>Apple, within your iCloud account. Active only if you are signed in to iCloud and have iCloud enabled for the app. We cannot access this data.</td>
+          </tr>
+          <tr>
+            <td>Game Center (optional)</td>
+            <td>Leaderboards — submitting your ranking score and showing rankings.</td>
+            <td>Apple, under your Game Center account. Your Game Center nickname and score may be visible to other players according to your Game Center settings.</td>
+          </tr>
+          <tr>
+            <td>App Store / StoreKit</td>
+            <td>In-App Purchases and restoring purchases.</td>
+            <td>Apple. Payments are handled entirely by Apple; we never receive your payment details. The app only checks on-device whether a purchase is active.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      Apple’s handling of this data is governed by the
+      <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a>.
+      Apple may provide us with aggregated, anonymous App Store statistics (e.g. download counts);
+      these do not identify you.
+    </p>
+
+    <h2><span class="sec-num">05</span> Tracking</h2>
+    <p>
+      The app does not track you across apps or websites owned by other companies and does not
+      request App Tracking Transparency permission. Its Apple Privacy Manifest declares
+      <code>NSPrivacyTracking = false</code> and no collected data types.
+    </p>
+
+    <h2><span class="sec-num">06</span> Children</h2>
+    <p>
+      Null Proof is suitable for all ages. Because the app collects no personal data, it does not
+      knowingly collect any information from children.
+    </p>
+
+    <h2><span class="sec-num">07</span> Your choices and deleting data</h2>
+    <ul>
+      <li><strong>Reset progress:</strong> Settings → Progress → <em>Reset all progress</em> in the app.</li>
+      <li><strong>iCloud sync:</strong> disable iCloud for the app in iOS Settings → [your name] → iCloud.</li>
+      <li><strong>Game Center:</strong> manage or sign out in iOS Settings → Game Center.</li>
+      <li><strong>Delete everything local:</strong> delete the app from your device. Data synced to iCloud can be managed in iOS Settings → [your name] → iCloud → Manage Storage.</li>
+    </ul>
+    <p>
+      Since we hold no personal data about you, there is nothing for us to export or delete on our side.
+      If you have questions about your rights under GDPR or other privacy laws, contact us at the address above.
+    </p>
+
+    <h2><span class="sec-num">08</span> Changes to this policy</h2>
+    <p>
+      If this policy changes, the updated version will be published on this page with a new effective date.
+    </p>
+
+    <h2><span class="sec-num">09</span> Contact</h2>
+    <p>Email: <a href="mailto:qbapolak@gmail.com">qbapolak@gmail.com</a> · <a href="support.html">Support page</a></p>
   </div>
 
-  <h2>1. Who we are</h2>
-  <p>
-    Null Proof is developed by an independent developer (“we”, “us”).
-    Contact: <a href="mailto:qbapolak@gmail.com">qbapolak@gmail.com</a>.
-  </p>
-
-  <h2>2. Data we collect</h2>
-  <p>
-    <strong>None.</strong> We do not operate any servers for the app, and the app does not send any
-    information to us or to any third party. We do not create user accounts, and we do not use
-    advertising identifiers (IDFA), fingerprinting, crash-reporting or analytics services.
-  </p>
-
-  <h2>3. Data stored on your device</h2>
-  <p>
-    To let you continue playing, the app saves game state locally on your device, for example:
-    solved levels, in-level notes, selected game mode, sound/haptics settings and leaderboard
-    eligibility flags. This data is kept in the app’s local storage (<code>UserDefaults</code>) and in the
-    iOS Keychain. It never leaves your device except through the Apple services described below.
-  </p>
-
-  <h2>4. Services provided by Apple</h2>
-  <table>
-    <tr><th>Service</th><th>Purpose</th><th>Who processes the data</th></tr>
-    <tr>
-      <td>iCloud Key-Value Storage &amp; iCloud Keychain (optional)</td>
-      <td>Synchronising your game progress and mode flags between your own devices.</td>
-      <td>Apple, within your iCloud account. Active only if you are signed in to iCloud and have iCloud enabled for the app. We cannot access this data.</td>
-    </tr>
-    <tr>
-      <td>Game Center (optional)</td>
-      <td>Leaderboards — submitting your ranking score and showing rankings.</td>
-      <td>Apple, under your Game Center account. Your Game Center nickname and score may be visible to other players according to your Game Center settings.</td>
-    </tr>
-    <tr>
-      <td>App Store / StoreKit</td>
-      <td>In-App Purchases and restoring purchases.</td>
-      <td>Apple. Payments are handled entirely by Apple; we never receive your payment details. The app only checks on-device whether a purchase is active.</td>
-    </tr>
-  </table>
-  <p>
-    Apple’s handling of this data is governed by the
-    <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a>.
-    Apple may provide us with aggregated, anonymous App Store statistics (e.g. download counts);
-    these do not identify you.
-  </p>
-
-  <h2>5. Tracking</h2>
-  <p>
-    The app does not track you across apps or websites owned by other companies and does not
-    request App Tracking Transparency permission. Its Apple Privacy Manifest declares
-    <code>NSPrivacyTracking = false</code> and no collected data types.
-  </p>
-
-  <h2>6. Children</h2>
-  <p>
-    Null Proof is suitable for all ages. Because the app collects no personal data, it does not
-    knowingly collect any information from children.
-  </p>
-
-  <h2>7. Your choices and deleting data</h2>
-  <ul>
-    <li><strong>Reset progress:</strong> Settings → Progress → <em>Reset all progress</em> in the app.</li>
-    <li><strong>iCloud sync:</strong> disable iCloud for the app in iOS Settings → [your name] → iCloud.</li>
-    <li><strong>Game Center:</strong> manage or sign out in iOS Settings → Game Center.</li>
-    <li><strong>Delete everything local:</strong> delete the app from your device. Data synced to iCloud can be managed in iOS Settings → [your name] → iCloud → Manage Storage.</li>
-  </ul>
-  <p>
-    Since we hold no personal data about you, there is nothing for us to export or delete on our side.
-    If you have questions about your rights under GDPR or other privacy laws, contact us at the address above.
-  </p>
-
-  <h2>8. Changes to this policy</h2>
-  <p>
-    If this policy changes, the updated version will be published on this page with a new effective date.
-  </p>
-
-  <h2>9. Contact</h2>
-  <p>Email: <a href="mailto:qbapolak@gmail.com">qbapolak@gmail.com</a> · <a href="support.html">Support page</a></p>
-
-  <footer>NULL PROOF · <a href="./">HOME</a> · <a href="press.html">PRESS KIT</a> · <a href="support.html">SUPPORT</a></footer>
+  <footer class="site-footer">
+    <div class="footer-links">
+      <span>NULL PROOF</span>
+      <span>·</span>
+      <a href="index.html">Home</a>
+      <span>·</span>
+      <a href="press.html">Press Kit</a>
+      <span>·</span>
+      <a href="privacy.html">Privacy</a>
+      <span>·</span>
+      <a href="support.html">Support</a>
+      <span>·</span>
+      <a href="mailto:qbapolak@gmail.com">Contact</a>
+    </div>
+    <span class="footer-note">Zero ads · Zero tracking · Zero third-party SDKs</span>
+  </footer>
 </main>
 </body>
 </html>

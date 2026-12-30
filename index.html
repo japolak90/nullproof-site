@@ -3,23 +3,328 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Null Proof</title>
-  <meta name="description" content="Null Proof — a wordless logic deduction game for iPhone and iPad.">
+  <title>Null Proof — Wordless Logic Deduction</title>
+  <meta name="description" content="Null Proof is a wordless logic deduction game for iPhone and iPad. Uncover 7 hidden symbols across 75 handcrafted, solver-verified grid proofs.">
+  <meta name="theme-color" content="#0B0E14">
+  <link rel="icon" type="image/png" href="presskit/app-icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
-  <header><span class="brand">NULL PROOF</span></header>
-  <h1>Null Proof</h1>
-  <p class="meta">A wordless logic deduction game for iPhone and iPad.</p>
-  <p>No ads. No tracking. No third-party SDKs.</p>
-  <nav class="links">
-    <a href="press.html">Press Kit</a>
-    <a href="privacy.html">Privacy Policy</a>
-    <a href="support.html">Support</a>
-    <a href="mailto:qbapolak@gmail.com">Contact</a>
-  </nav>
-  <footer>NULL PROOF</footer>
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <img class="brand-icon" src="presskit/app-icon.png" alt="" width="24" height="24">
+      <span>NULL PROOF</span>
+    </a>
+    <nav class="topnav" aria-label="Primary">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="press.html">Press Kit</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+
+  <section class="landing-hero">
+    <div class="hero-copy">
+      <p class="eyebrow">iOS 17+ · iPhone &amp; iPad</p>
+      <h1>Zero words.<br>Pure deduction.</h1>
+      <p class="lead">
+        Seven cryptic geometric symbols hide the laws of the grid. Uncover them silently across
+        75 handcrafted, solver-verified logic proofs — with no tutorials, no timers, and no hints.
+      </p>
+      <div class="hero-status">
+        <span class="pill"><span class="pill-dot" aria-hidden="true"></span>Coming soon to the App Store</span>
+      </div>
+      <div class="btn-row">
+        <a class="btn primary" href="press.html">Press Kit</a>
+        <a class="btn" href="mailto:qbapolak@gmail.com?subject=Null%20Proof%20Press%20%2F%20TestFlight">Request TestFlight</a>
+      </div>
+    </div>
+
+    <div class="board-frame" aria-label="Interactive decorative 4 by 4 grid preview">
+      <div class="board-hud">
+        <span class="hud-title">NULL PROOF</span>
+        <span class="hud-meta">4×4</span>
+      </div>
+      <div class="board-grid" id="demo-board">
+        <!-- Row 0 -->
+        <button type="button" class="tile is-on" aria-pressed="true" aria-label="Tile 1,1 · glyph-1">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <text x="24" y="25" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="700" fill="currentColor">2</text>
+          </svg>
+        </button>
+        <button type="button" class="tile" aria-pressed="false" aria-label="Tile 1,2"></button>
+        <button type="button" class="tile is-on" aria-pressed="true" aria-label="Tile 1,3 · glyph-5">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <circle cx="13.5" cy="24" r="4.4" fill="none" stroke="currentColor" stroke-width="3.2"/>
+            <circle cx="34.5" cy="24" r="4.4" fill="none" stroke="currentColor" stroke-width="3.2"/>
+            <line x1="24" y1="10" x2="24" y2="38" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <button type="button" class="tile" aria-pressed="false" aria-label="Tile 1,4"></button>
+
+        <!-- Row 1 -->
+        <button type="button" class="tile" aria-pressed="false" aria-label="Tile 2,1"></button>
+        <button type="button" class="tile" aria-pressed="false" aria-label="Tile 2,2 · glyph-2">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <line x1="12" y1="24" x2="36" y2="24" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+            <line x1="24" y1="12" x2="24" y2="36" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+            <circle cx="12" cy="24" r="3.6" fill="currentColor"/>
+            <circle cx="36" cy="24" r="3.6" fill="currentColor"/>
+            <circle cx="24" cy="12" r="3.6" fill="currentColor"/>
+            <circle cx="24" cy="36" r="3.6" fill="currentColor"/>
+          </svg>
+        </button>
+        <button type="button" class="tile is-on" aria-pressed="true" aria-label="Tile 2,3 · glyph-4">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <line x1="9" y1="24" x2="24" y2="24" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <rect x="24" y="19.5" width="15" height="9" rx="2" fill="currentColor"/>
+          </svg>
+        </button>
+        <button type="button" class="tile" aria-pressed="false" aria-label="Tile 2,4"></button>
+
+        <!-- Row 2 -->
+        <button type="button" class="tile is-on" aria-pressed="true" aria-label="Tile 3,1 · glyph-6">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M24 8 Q24 24 40 24 Q24 24 24 40 Q24 24 8 24 Q24 24 24 8 Z" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button type="button" class="tile is-on" aria-pressed="true" aria-label="Tile 3,2"></button>
+        <button type="button" class="tile" aria-pressed="false" aria-label="Tile 3,3 · glyph-3">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <polyline points="14,34 14,14 34,14" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="14" cy="34" r="4.2" fill="currentColor"/>
+            <circle cx="14" cy="14" r="4.2" fill="currentColor"/>
+            <circle cx="34" cy="14" r="4.2" fill="currentColor"/>
+            <circle cx="34" cy="34" r="3.6" fill="none" stroke="currentColor" stroke-width="3.2"/>
+          </svg>
+        </button>
+        <button type="button" class="tile" aria-pressed="false" aria-label="Tile 3,4"></button>
+
+        <!-- Row 3 -->
+        <button type="button" class="tile" aria-pressed="false" aria-label="Tile 4,1"></button>
+        <button type="button" class="tile" aria-pressed="false" aria-label="Tile 4,2"></button>
+        <button type="button" class="tile" aria-pressed="false" aria-label="Tile 4,3 · glyph-7">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M24 38.5 L24 23.5 L11 16 M24 23.5 L37 16" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button type="button" class="tile is-on" aria-pressed="true" aria-label="Tile 4,4"></button>
+      </div>
+      <div class="board-footer">
+        <span>TAP TILES</span>
+        <button type="button" class="board-reset" id="demo-reset">CLEAR</button>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="symbols-heading">
+    <div class="section-head">
+      <h2 id="symbols-heading"><span class="sec-num">I–VII</span> Seven Cryptic Symbols</h2>
+    </div>
+    <div class="symbol-strip">
+      <div class="symbol-card" aria-label="Symbol I">
+        <div class="symbol-glyph">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <text x="24" y="25" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="700" fill="currentColor">2</text>
+          </svg>
+        </div>
+        <span class="symbol-label">I</span>
+      </div>
+
+      <div class="symbol-card" aria-label="Symbol II">
+        <div class="symbol-glyph">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <line x1="12" y1="24" x2="36" y2="24" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+            <line x1="24" y1="12" x2="24" y2="36" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+            <circle cx="12" cy="24" r="3.6" fill="currentColor"/>
+            <circle cx="36" cy="24" r="3.6" fill="currentColor"/>
+            <circle cx="24" cy="12" r="3.6" fill="currentColor"/>
+            <circle cx="24" cy="36" r="3.6" fill="currentColor"/>
+          </svg>
+        </div>
+        <span class="symbol-label">II</span>
+      </div>
+
+      <div class="symbol-card" aria-label="Symbol III">
+        <div class="symbol-glyph">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <polyline points="14,34 14,14 34,14" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="14" cy="34" r="4.2" fill="currentColor"/>
+            <circle cx="14" cy="14" r="4.2" fill="currentColor"/>
+            <circle cx="34" cy="14" r="4.2" fill="currentColor"/>
+            <circle cx="34" cy="34" r="3.6" fill="none" stroke="currentColor" stroke-width="3.2"/>
+          </svg>
+        </div>
+        <span class="symbol-label">III</span>
+      </div>
+
+      <div class="symbol-card" aria-label="Symbol IV">
+        <div class="symbol-glyph">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <line x1="9" y1="24" x2="24" y2="24" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <rect x="24" y="19.5" width="15" height="9" rx="2" fill="currentColor"/>
+          </svg>
+        </div>
+        <span class="symbol-label">IV</span>
+      </div>
+
+      <div class="symbol-card" aria-label="Symbol V">
+        <div class="symbol-glyph">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <circle cx="13.5" cy="24" r="4.4" fill="none" stroke="currentColor" stroke-width="3.2"/>
+            <circle cx="34.5" cy="24" r="4.4" fill="none" stroke="currentColor" stroke-width="3.2"/>
+            <line x1="24" y1="10" x2="24" y2="38" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <span class="symbol-label">V</span>
+      </div>
+
+      <div class="symbol-card" aria-label="Symbol VI">
+        <div class="symbol-glyph">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M24 8 Q24 24 40 24 Q24 24 24 40 Q24 24 8 24 Q24 24 24 8 Z" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <span class="symbol-label">VI</span>
+      </div>
+
+      <div class="symbol-card" aria-label="Symbol VII">
+        <div class="symbol-glyph">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M24 38.5 L24 23.5 L11 16 M24 23.5 L37 16" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <span class="symbol-label">VII</span>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="features-heading">
+    <div class="section-head">
+      <h2 id="features-heading">Built for Pure Thought</h2>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card">
+        <span class="card-index">01</span>
+        <h3>75 Handcrafted Proofs</h3>
+        <p>Five chapters of fifteen boards. Seven silent sandbox levels introduce new symbols, and all 68 remaining puzzles are solver-verified to have one unique solution.</p>
+      </article>
+      <article class="feature-card">
+        <span class="card-index">02</span>
+        <h3>Hypothesis Codex</h3>
+        <p>Record and refine your own theories for <code>SYMBOL I–VII</code> inside a spoiler-free personal notebook synced across your devices.</p>
+      </article>
+      <article class="feature-card">
+        <span class="card-index">03</span>
+        <h3>Pure Deduction</h3>
+        <p>Binary <code>PULSE</code> verdicts by default in Canonical Hardcore. Solve in a single <code>PULSE</code> for the seal, with separate Hardcore and Standard Game Center leaderboards.</p>
+      </article>
+      <article class="feature-card">
+        <span class="card-index">04</span>
+        <h3>Respects Your Focus</h3>
+        <p>Play Chapter I (15 boards) free. Unlock Volume I (Chapters II–V, 60 boards) with a single one-time purchase of $5.99 — no ads, no hints, no tracking, no third-party SDKs.</p>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="preview-heading">
+    <div class="section-head">
+      <h2 id="preview-heading">Screenshots <span class="count">iPHONE 6.9"</span></h2>
+      <a class="section-link" href="press.html">All 12 assets &amp; .zip →</a>
+    </div>
+    <div class="asset-grid">
+      <figure class="asset-card">
+        <a href="presskit/screenshots/iphone-01-zero-words-pure-deduction.jpg" target="_blank" rel="noopener" data-caption="iPhone 6.9&quot; · 01 — Zero Words. Pure Deduction.">
+          <img src="presskit/screenshots/iphone-01-zero-words-pure-deduction.jpg" alt="Null Proof iPhone screenshot 1 — Zero Words. Pure Deduction." loading="lazy">
+        </a>
+        <figcaption>01 · Zero Words. Pure Deduction.</figcaption>
+      </figure>
+      <figure class="asset-card">
+        <a href="presskit/screenshots/iphone-02-discover-7-hidden-symbols.jpg" target="_blank" rel="noopener" data-caption="iPhone 6.9&quot; · 02 — Discover 7 Hidden Symbols">
+          <img src="presskit/screenshots/iphone-02-discover-7-hidden-symbols.jpg" alt="Null Proof iPhone screenshot 2 — Discover 7 Hidden Symbols." loading="lazy">
+        </a>
+        <figcaption>02 · Discover 7 Hidden Symbols</figcaption>
+      </figure>
+      <figure class="asset-card">
+        <a href="presskit/screenshots/iphone-03-solver-verified-zero-guesswork.jpg" target="_blank" rel="noopener" data-caption="iPhone 6.9&quot; · 03 — Solver-Verified. Zero Guesswork.">
+          <img src="presskit/screenshots/iphone-03-solver-verified-zero-guesswork.jpg" alt="Null Proof iPhone screenshot 3 — Solver-Verified. Zero Guesswork." loading="lazy">
+        </a>
+        <figcaption>03 · Solver-Verified. Zero Guesswork.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <span>NULL PROOF</span>
+      <span>·</span>
+      <a href="index.html">Home</a>
+      <span>·</span>
+      <a href="press.html">Press Kit</a>
+      <span>·</span>
+      <a href="privacy.html">Privacy</a>
+      <span>·</span>
+      <a href="support.html">Support</a>
+      <span>·</span>
+      <a href="mailto:qbapolak@gmail.com">Contact</a>
+    </div>
+    <span class="footer-note">Zero ads · Zero tracking · Zero third-party SDKs</span>
+  </footer>
 </main>
+
+<dialog class="lightbox" id="lightbox" aria-label="Screenshot preview">
+  <div class="lb-head">
+    <span id="lb-caption">Preview</span>
+    <button type="button" class="lb-close" id="lb-close">Close</button>
+  </div>
+  <div class="lb-body">
+    <img id="lb-img" src="" alt="">
+  </div>
+</dialog>
+
+<script>
+  (function () {
+    const board = document.getElementById('demo-board');
+    const resetBtn = document.getElementById('demo-reset');
+    if (board) {
+      board.addEventListener('click', function (e) {
+        const tile = e.target.closest('.tile');
+        if (!tile) return;
+        const next = tile.classList.toggle('is-on');
+        tile.setAttribute('aria-pressed', String(next));
+      });
+    }
+    if (board && resetBtn) {
+      resetBtn.addEventListener('click', function () {
+        board.querySelectorAll('.tile.is-on').forEach(function (tile) {
+          tile.classList.remove('is-on');
+          tile.setAttribute('aria-pressed', 'false');
+        });
+      });
+    }
+
+    const dialog = document.getElementById('lightbox');
+    if (!dialog || typeof dialog.showModal !== 'function') return;
+    const img = document.getElementById('lb-img');
+    const caption = document.getElementById('lb-caption');
+    const closeBtn = document.getElementById('lb-close');
+
+    document.querySelectorAll('.asset-card a').forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        e.preventDefault();
+        img.src = link.getAttribute('href');
+        img.alt = link.getAttribute('data-caption') || '';
+        caption.textContent = link.getAttribute('data-caption') || 'Preview';
+        dialog.showModal();
+      });
+    });
+
+    closeBtn.addEventListener('click', function () { dialog.close(); });
+    dialog.addEventListener('click', function (e) {
+      if (e.target === dialog) dialog.close();
+    });
+  })();
+</script>
 </body>
 </html>
