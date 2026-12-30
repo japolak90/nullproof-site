@@ -1,0 +1,63 @@
+NULL PROOF — PRESS FACT SHEET
+==============================
+
+Title:         Null Proof
+Subtitle:      Wordless Grid Rule Discovery
+Developer:     Independent solo developer
+Release:       v1.0.0 (Pre-launch)
+Platform:      iOS 17.0+ (Universal iPhone & iPad)
+Category:      Games → Puzzle (Secondary: Games → Board)
+Age Rating:    4+
+Languages:     Wordless gameplay; English UI
+Price Model:   Freemium — one-time unlock
+               • Chapter I (15 levels, 1-01–1-15): Free
+               • Volume I — Chapters II–V (60 levels, 2-01–5-15):
+                 $5.99 USD one-time Non-Consumable IAP (Family Sharing enabled;
+                 localized pricing varies)
+Ads / Tracking: None. Zero ads, zero subscriptions, zero paid hints,
+               zero tracking, zero third-party SDKs.
+
+ELEVATOR PITCH
+Null Proof is a wordless logic deduction game where you uncover 7 hidden
+symbol rules across 75 handcrafted grid proofs—with no ads, no timers, and
+no hints.
+
+ABOUT
+No words. No tutorials. No guesswork.
+Seven cryptic geometric symbols govern the laws of the grid, and only your
+deduction can prove them. Designed for fans of The Witness, LOK Digital,
+Taiji, Tametsi, and variant Sudoku, Null Proof brings calm, demanding
+rule-discovery puzzles to one-handed portrait iPhone play and full iPad
+support.
+
+KEY FEATURES
+• 75 handcrafted logic proofs (5 chapters × 15 levels): 7 brief silent
+  sandbox boards introduce new symbols (1-01, 1-02, 1-05, 1-09, 3-01,
+  4-01, 5-01), and all 68 remaining puzzles are solver-verified to have
+  one unique solution.
+• 7 cryptic Bauhaus symbols taught purely through grid experiments and
+  PULSE feedback—zero text explanations.
+• Built-in Hypothesis Codex: spoiler-free personal notebook for recording
+  your own theories on SYMBOL I–VII.
+• Pure Deduction seal: solve any proof in 1 PULSE to earn the mark.
+• Dual modes with separate Game Center leaderboards: Canonical Hardcore
+  (default binary verdict) and optional irreversible Standard mode.
+• One-handed portrait iPhone ergonomics (tap, drag, Lock pin) plus
+  Universal iPad layout (Portrait & Landscape).
+• 100% offline-first with optional iCloud Key-Value progress sync.
+• No ads, no timers, no subscriptions, no paid hints, no tracking.
+
+ZERO-SPOILER NOTE FOR PRESS & CREATORS
+Please avoid explaining or hinting at what SYMBOL I–VII mean in headlines,
+thumbnails, or copy. Levels 1-01 through 1-05 are safe to capture and show.
+
+LINKS
+Press Kit:      https://japolak90.github.io/nullproof-site/press.html
+Website:        https://japolak90.github.io/nullproof-site/
+Privacy Policy: https://japolak90.github.io/nullproof-site/privacy.html
+Support:        https://japolak90.github.io/nullproof-site/support.html
+App Store:      Coming soon (pre-launch)
+
+PRESS & CREATOR CONTACT
+Email: qbapolak@gmail.com
+TestFlight invites and Volume I promo codes available on request.
