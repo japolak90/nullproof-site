@@ -5,492 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Press Kit · Null Proof</title>
   <meta name="description" content="Press kit, fact sheet, icon and high-resolution screenshots for Null Proof — a wordless logic deduction game for iPhone and iPad.">
-  <style>
-    :root {
-      --bg: #0B0E14;
-      --surface: #121722;
-      --elevated: #161B26;
-      --border: #252E40;
-      --border-strong: #3A4761;
-      --text: #E9EEF6;
-      --muted: #8290A8;
-      --gold: #F4C95D;
-      --gold-ink: #0B0E14;
-      --emerald: #5CE1A8;
-    }
-
-    * { box-sizing: border-box; }
-
-    html, body {
-      margin: 0;
-      padding: 0;
-      background: var(--bg);
-      color: var(--text);
-      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    main {
-      max-width: 980px;
-      margin: 0 auto;
-      padding: 36px 24px 72px;
-    }
-
-    a {
-      color: var(--gold);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .topbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      padding-bottom: 24px;
-      border-bottom: 1px solid var(--border);
-      flex-wrap: wrap;
-    }
-
-    .brand {
-      font: 700 13px/1 ui-monospace, "SF Mono", Menlo, monospace;
-      letter-spacing: 0.2em;
-      color: var(--text);
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .brand::before {
-      content: "";
-      width: 10px;
-      height: 10px;
-      border-radius: 2px;
-      background: var(--gold);
-      box-shadow: 0 0 10px rgba(244, 201, 93, 0.5);
-    }
-
-    .brand:hover {
-      text-decoration: none;
-      color: var(--gold);
-    }
-
-    .topnav {
-      display: flex;
-      gap: 20px;
-      font-size: 13px;
-      letter-spacing: 0.04em;
-    }
-
-    .topnav a {
-      color: var(--muted);
-    }
-
-    .topnav a:hover {
-      color: var(--text);
-      text-decoration: none;
-    }
-
-    .hero {
-      display: flex;
-      align-items: flex-start;
-      gap: 24px;
-      margin: 36px 0 28px;
-    }
-
-    .hero-icon {
-      width: 88px;
-      height: 88px;
-      border-radius: 20px;
-      border: 1px solid var(--border-strong);
-      flex-shrink: 0;
-      display: block;
-      background: var(--surface);
-    }
-
-    .eyebrow {
-      font: 600 11px/1 ui-monospace, "SF Mono", Menlo, monospace;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 8px;
-    }
-
-    h1 {
-      font-size: 36px;
-      line-height: 1.1;
-      letter-spacing: -0.02em;
-      margin: 0 0 10px;
-    }
-
-    .lead {
-      margin: 0;
-      color: var(--muted);
-      font-size: 16px;
-      max-width: 68ch;
-    }
-
-    h2 {
-      font-size: 19px;
-      line-height: 1.3;
-      letter-spacing: -0.01em;
-      margin: 44px 0 14px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    h2 .count {
-      font: 600 11px/1 ui-monospace, "SF Mono", Menlo, monospace;
-      color: var(--muted);
-      background: var(--elevated);
-      border: 1px solid var(--border);
-      padding: 4px 8px;
-      border-radius: 6px;
-      letter-spacing: 0.08em;
-    }
-
-    p {
-      margin: 0 0 14px;
-      color: var(--text);
-    }
-
-    ul {
-      margin: 0 0 16px;
-      padding-left: 20px;
-    }
-
-    li {
-      margin-bottom: 10px;
-      color: var(--text);
-    }
-
-    code {
-      font: 600 0.86em/1.2 ui-monospace, "SF Mono", Menlo, monospace;
-      background: var(--elevated);
-      border: 1px solid var(--border);
-      color: var(--gold);
-      padding: 2px 6px;
-      border-radius: 5px;
-      white-space: nowrap;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 20px 22px;
-      margin: 20px 0;
-    }
-
-    .card.download-bar {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .card-desc {
-      margin: 0;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .btn-row {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 11px 18px;
-      border-radius: 10px;
-      border: 1px solid var(--border-strong);
-      background: var(--elevated);
-      color: var(--text);
-      font-weight: 600;
-      font-size: 14px;
-      line-height: 1.2;
-      transition: border-color 0.15s ease, transform 0.15s ease, background 0.15s ease;
-    }
-
-    .btn:hover {
-      border-color: var(--gold);
-      text-decoration: none;
-      transform: translateY(-1px);
-    }
-
-    .btn.primary {
-      background: var(--gold);
-      border-color: var(--gold);
-      color: var(--gold-ink);
-    }
-
-    .btn.primary:hover {
-      background: #f7d57a;
-      border-color: #f7d57a;
-    }
-
-    .table-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      overflow: hidden;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 15px;
-    }
-
-    th, td {
-      text-align: left;
-      padding: 12px 18px;
-      border-bottom: 1px solid var(--border);
-      vertical-align: top;
-    }
-
-    tr:last-child th,
-    tr:last-child td {
-      border-bottom: none;
-    }
-
-    th {
-      width: 220px;
-      color: var(--muted);
-      font-weight: 600;
-      font-size: 13px;
-      letter-spacing: 0.02em;
-    }
-
-    .callout {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-left: 3px solid var(--gold);
-      border-radius: 12px;
-      padding: 16px 20px;
-      margin: 26px 0;
-      font-size: 15px;
-    }
-
-    .callout strong {
-      color: var(--gold);
-    }
-
-    .icon-row {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    .icon-row img {
-      width: 96px;
-      height: 96px;
-      border-radius: 22px;
-      border: 1px solid var(--border-strong);
-      display: block;
-      background: var(--elevated);
-    }
-
-    .icon-meta {
-      flex: 1;
-      min-width: 220px;
-    }
-
-    .icon-meta p {
-      margin: 4px 0 8px;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .badge-ok {
-      display: inline-block;
-      font: 600 11px/1 ui-monospace, "SF Mono", Menlo, monospace;
-      color: var(--emerald);
-      background: rgba(92, 225, 168, 0.1);
-      border: 1px solid rgba(92, 225, 168, 0.35);
-      padding: 4px 8px;
-      border-radius: 6px;
-      margin-left: 8px;
-      vertical-align: middle;
-    }
-
-    .asset-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 16px;
-      margin: 0 0 28px;
-    }
-
-    .asset-card {
-      margin: 0;
-      display: flex;
-      flex-direction: column;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      overflow: hidden;
-      transition: border-color 0.15s ease, transform 0.15s ease;
-    }
-
-    .asset-card:hover {
-      border-color: var(--gold);
-      transform: translateY(-2px);
-    }
-
-    .asset-card a {
-      display: block;
-      background: var(--bg);
-    }
-
-    .asset-card img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    .asset-card figcaption {
-      margin-top: auto;
-      padding: 10px 12px;
-      font-size: 12px;
-      line-height: 1.4;
-      color: var(--muted);
-      border-top: 1px solid var(--border);
-    }
-
-    footer {
-      margin-top: 56px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font: 12px/1.6 ui-monospace, "SF Mono", Menlo, monospace;
-      letter-spacing: 0.08em;
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    footer a {
-      color: var(--muted);
-    }
-
-    footer a:hover {
-      color: var(--gold);
-      text-decoration: none;
-    }
-
-    /* Lightbox */
-    dialog.lightbox {
-      padding: 0;
-      border: 1px solid var(--border-strong);
-      border-radius: 14px;
-      background: var(--surface);
-      color: var(--text);
-      max-width: min(92vw, 960px);
-      max-height: 92vh;
-      overflow: hidden;
-    }
-
-    dialog.lightbox::backdrop {
-      background: rgba(6, 8, 12, 0.86);
-    }
-
-    .lb-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 10px 14px;
-      border-bottom: 1px solid var(--border);
-      font-size: 13px;
-      color: var(--muted);
-    }
-
-    .lb-close {
-      background: var(--elevated);
-      border: 1px solid var(--border-strong);
-      color: var(--text);
-      border-radius: 8px;
-      padding: 4px 10px;
-      font: 600 13px/1 inherit;
-      cursor: pointer;
-    }
-
-    .lb-close:hover {
-      border-color: var(--gold);
-      color: var(--gold);
-    }
-
-    .lb-body {
-      padding: 12px;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      background: var(--bg);
-    }
-
-    .lb-body img {
-      max-width: 100%;
-      max-height: calc(92vh - 76px);
-      width: auto;
-      height: auto;
-      border-radius: 8px;
-      display: block;
-    }
-
-    @media (max-width: 760px) {
-      .asset-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-      .hero {
-        flex-direction: column;
-        gap: 16px;
-      }
-    }
-
-    @media (max-width: 640px) {
-      main {
-        padding: 24px 16px 56px;
-      }
-      h1 {
-        font-size: 30px;
-      }
-      table, tbody, tr, th, td {
-        display: block;
-        width: 100%;
-      }
-      th {
-        padding: 12px 16px 2px;
-        border-bottom: none;
-      }
-      td {
-        padding: 2px 16px 12px;
-      }
-    }
-
-    @media (max-width: 460px) {
-      .asset-grid {
-        grid-template-columns: 1fr;
-      }
-      .btn {
-        width: 100%;
-      }
-    }
-  </style>
+  <meta name="theme-color" content="#0B0E14">
+  <link rel="icon" type="image/png" href="presskit/app-icon.png">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <main>
   <header class="topbar">
-    <a class="brand" href="index.html">NULL PROOF</a>
-    <nav class="topnav">
+    <a class="brand" href="index.html">
+      <img class="brand-icon" src="presskit/app-icon.png" alt="" width="24" height="24">
+      <span>NULL PROOF</span>
+    </a>
+    <nav class="topnav" aria-label="Primary">
       <a href="index.html">Home</a>
+      <a href="press.html" aria-current="page">Press Kit</a>
       <a href="privacy.html">Privacy</a>
       <a href="support.html">Support</a>
     </nav>
@@ -508,18 +36,18 @@
   <div class="card download-bar">
     <div>
       <strong>Quick download &amp; review access</strong>
-      <p class="card-desc">Lossless 1024×1024 icon, 12 high-resolution iPhone &amp; iPad screenshots, and a plain-text fact sheet.</p>
+      <p class="card-desc">Lossless 1024×1024 icon, 16 high-resolution iPhone &amp; iPad screenshots, and a plain-text fact sheet.</p>
     </div>
     <div class="btn-row">
-      <a class="btn primary" href="presskit/nullproof-presskit.zip" download>Download Press Kit (.zip)</a>
-      <a class="btn" href="presskit/app-icon.png" download>App Icon (1024×1024 PNG)</a>
+      <a class="btn primary" href="presskit/nullproof-presskit.zip?v=2" download="nullproof-presskit.zip">Download Press Kit (.zip)</a>
+      <a class="btn" href="presskit/app-icon.png?v=2" download="nullproof-app-icon.png">App Icon (1024×1024 PNG)</a>
       <a class="btn" href="mailto:qbapolak@gmail.com?subject=Null%20Proof%20Press%20%2F%20Promo%20Code">Request TestFlight / Promo Code</a>
     </div>
   </div>
 
   <h2>Fact Sheet</h2>
   <div class="table-card">
-    <table>
+    <table class="fact-table">
       <tbody>
         <tr><th>Developer</th><td>Independent solo developer</td></tr>
         <tr><th>Platform</th><td>iOS 17.0+ (Universal iPhone &amp; iPad)</td></tr>
@@ -554,78 +82,101 @@
 
   <h2>App Icon <span class="badge-ok">NO ALPHA</span></h2>
   <div class="card icon-row">
-    <img src="presskit/app-icon.png" alt="Null Proof app icon" width="96" height="96">
+    <img src="presskit/app-icon.png?v=2" alt="Null Proof app icon" width="96" height="96">
     <div class="icon-meta">
       <strong>AppIcon (1024×1024 PNG)</strong>
       <p>Dark matte Bauhaus grid with gold ∅ mark and glowing amber tile.</p>
-      <a href="presskit/app-icon.png" download>Download full-resolution PNG →</a>
+      <a href="presskit/app-icon.png?v=2" download="nullproof-app-icon.png">Download full-resolution PNG →</a>
     </div>
   </div>
 
-  <h2>Screenshots — iPhone 6.9" <span class="count">6 IMAGES · 1320×2868</span></h2>
-  <div class="asset-grid">
+  <h2>Screenshots — iPhone 6.9" <span class="count">8 IMAGES · 1320×2868</span></h2>
+  <div class="asset-grid cols-4">
     <figure class="asset-card">
-      <a href="presskit/screenshots/iphone-01-zero-words-pure-deduction.jpg" target="_blank" rel="noopener" data-caption="iPhone 6.9&quot; · 01 — Zero Words. Pure Deduction."><img src="presskit/screenshots/iphone-01-zero-words-pure-deduction.jpg" alt="Null Proof iPhone screenshot 1 — Zero Words. Pure Deduction." loading="lazy"></a>
+      <a href="presskit/screenshots/iphone-01-zero-words-pure-deduction.jpg?v=2" target="_blank" rel="noopener" data-caption="iPhone 6.9&quot; · 01 — Zero Words. Pure Deduction."><img src="presskit/screenshots/iphone-01-zero-words-pure-deduction.jpg?v=2" alt="Null Proof iPhone screenshot 1 — Zero Words. Pure Deduction." loading="lazy"></a>
       <figcaption>01 · Zero Words. Pure Deduction.</figcaption>
     </figure>
     <figure class="asset-card">
-      <a href="presskit/screenshots/iphone-02-discover-7-hidden-symbols.jpg" target="_blank" rel="noopener" data-caption="iPhone 6.9&quot; · 02 — Discover 7 Hidden Symbols"><img src="presskit/screenshots/iphone-02-discover-7-hidden-symbols.jpg" alt="Null Proof iPhone screenshot 2 — Discover 7 Hidden Symbols." loading="lazy"></a>
-      <figcaption>02 · Discover 7 Hidden Symbols</figcaption>
+      <a href="presskit/screenshots/iphone-02-discover-7-hidden-symbols.jpg?v=2" target="_blank" rel="noopener" data-caption="iPhone 6.9&quot; · 02 — Discover 7 Hidden Symbols."><img src="presskit/screenshots/iphone-02-discover-7-hidden-symbols.jpg?v=2" alt="Null Proof iPhone screenshot 2 — Discover 7 Hidden Symbols." loading="lazy"></a>
+      <figcaption>02 · Discover 7 Hidden Symbols.</figcaption>
     </figure>
     <figure class="asset-card">
-      <a href="presskit/screenshots/iphone-03-solver-verified-zero-guesswork.jpg" target="_blank" rel="noopener" data-caption="iPhone 6.9&quot; · 03 — Solver-Verified. Zero Guesswork."><img src="presskit/screenshots/iphone-03-solver-verified-zero-guesswork.jpg" alt="Null Proof iPhone screenshot 3 — Solver-Verified. Zero Guesswork." loading="lazy"></a>
+      <a href="presskit/screenshots/iphone-03-solver-verified-zero-guesswork.jpg?v=2" target="_blank" rel="noopener" data-caption="iPhone 6.9&quot; · 03 — Solver-Verified. Zero Guesswork."><img src="presskit/screenshots/iphone-03-solver-verified-zero-guesswork.jpg?v=2" alt="Null Proof iPhone screenshot 3 — Solver-Verified. Zero Guesswork." loading="lazy"></a>
       <figcaption>03 · Solver-Verified. Zero Guesswork.</figcaption>
     </figure>
     <figure class="asset-card">
-      <a href="presskit/screenshots/iphone-04-write-your-own-rulebook.jpg" target="_blank" rel="noopener" data-caption="iPhone 6.9&quot; · 04 — Write Your Own Rulebook"><img src="presskit/screenshots/iphone-04-write-your-own-rulebook.jpg" alt="Null Proof iPhone screenshot 4 — Write Your Own Rulebook." loading="lazy"></a>
-      <figcaption>04 · Write Your Own Rulebook</figcaption>
+      <a href="presskit/screenshots/iphone-04-write-your-own-rulebook.jpg?v=2" target="_blank" rel="noopener" data-caption="iPhone 6.9&quot; · 04 — Write Your Own Rulebook."><img src="presskit/screenshots/iphone-04-write-your-own-rulebook.jpg?v=2" alt="Null Proof iPhone screenshot 4 — Write Your Own Rulebook." loading="lazy"></a>
+      <figcaption>04 · Write Your Own Rulebook.</figcaption>
     </figure>
     <figure class="asset-card">
-      <a href="presskit/screenshots/iphone-05-75-handcrafted-proofs.jpg" target="_blank" rel="noopener" data-caption="iPhone 6.9&quot; · 05 — 75 Handcrafted Proofs"><img src="presskit/screenshots/iphone-05-75-handcrafted-proofs.jpg" alt="Null Proof iPhone screenshot 5 — 75 Handcrafted Proofs." loading="lazy"></a>
-      <figcaption>05 · 75 Handcrafted Proofs</figcaption>
+      <a href="presskit/screenshots/iphone-05-75-handcrafted-proofs.jpg?v=2" target="_blank" rel="noopener" data-caption="iPhone 6.9&quot; · 05 — 75 Handcrafted Logic Proofs."><img src="presskit/screenshots/iphone-05-75-handcrafted-proofs.jpg?v=2" alt="Null Proof iPhone screenshot 5 — 75 Handcrafted Logic Proofs." loading="lazy"></a>
+      <figcaption>05 · 75 Handcrafted Logic Proofs.</figcaption>
     </figure>
     <figure class="asset-card">
-      <a href="presskit/screenshots/iphone-06-no-ads-no-hints.jpg" target="_blank" rel="noopener" data-caption="iPhone 6.9&quot; · 06 — No Ads. No Hints. Ever."><img src="presskit/screenshots/iphone-06-no-ads-no-hints.jpg" alt="Null Proof iPhone screenshot 6 — No Ads. No Hints. Ever." loading="lazy"></a>
-      <figcaption>06 · No Ads. No Hints. Ever.</figcaption>
+      <a href="presskit/screenshots/iphone-06-hardcore-or-standard-mode.jpg?v=2" target="_blank" rel="noopener" data-caption="iPhone 6.9&quot; · 06 — Hardcore or Standard Mode."><img src="presskit/screenshots/iphone-06-hardcore-or-standard-mode.jpg?v=2" alt="Null Proof iPhone screenshot 6 — Hardcore or Standard Mode." loading="lazy"></a>
+      <figcaption>06 · Hardcore or Standard Mode.</figcaption>
+    </figure>
+    <figure class="asset-card">
+      <a href="presskit/screenshots/iphone-07-no-ads-no-hints.jpg?v=2" target="_blank" rel="noopener" data-caption="iPhone 6.9&quot; · 07 — No Ads. No Hints. One-Time Unlock."><img src="presskit/screenshots/iphone-07-no-ads-no-hints.jpg?v=2" alt="Null Proof iPhone screenshot 7 — No Ads. No Hints. One-Time Unlock." loading="lazy"></a>
+      <figcaption>07 · No Ads. No Hints. One-Time Unlock.</figcaption>
+    </figure>
+    <figure class="asset-card">
+      <a href="presskit/screenshots/iphone-08-start-chapter-i-free.jpg?v=2" target="_blank" rel="noopener" data-caption="iPhone 6.9&quot; · 08 — Start Chapter I Free Today."><img src="presskit/screenshots/iphone-08-start-chapter-i-free.jpg?v=2" alt="Null Proof iPhone screenshot 8 — Start Chapter I Free Today." loading="lazy"></a>
+      <figcaption>08 · Start Chapter I Free Today.</figcaption>
     </figure>
   </div>
 
-  <h2>Screenshots — iPad 13" <span class="count">6 IMAGES · 2064×2752</span></h2>
-  <div class="asset-grid">
+  <h2>Screenshots — iPad 13" <span class="count">8 IMAGES · 2064×2752</span></h2>
+  <div class="asset-grid cols-4">
     <figure class="asset-card">
-      <a href="presskit/screenshots/ipad-01-zero-words-pure-deduction.jpg" target="_blank" rel="noopener" data-caption="iPad 13&quot; · 01 — Zero Words. Pure Deduction."><img src="presskit/screenshots/ipad-01-zero-words-pure-deduction.jpg" alt="Null Proof iPad screenshot 1 — Zero Words. Pure Deduction." loading="lazy"></a>
+      <a href="presskit/screenshots/ipad-01-zero-words-pure-deduction.jpg?v=2" target="_blank" rel="noopener" data-caption="iPad 13&quot; · 01 — Zero Words. Pure Deduction."><img src="presskit/screenshots/ipad-01-zero-words-pure-deduction.jpg?v=2" alt="Null Proof iPad screenshot 1 — Zero Words. Pure Deduction." loading="lazy"></a>
       <figcaption>01 · Zero Words. Pure Deduction.</figcaption>
     </figure>
     <figure class="asset-card">
-      <a href="presskit/screenshots/ipad-02-discover-7-hidden-symbols.jpg" target="_blank" rel="noopener" data-caption="iPad 13&quot; · 02 — Discover 7 Hidden Symbols"><img src="presskit/screenshots/ipad-02-discover-7-hidden-symbols.jpg" alt="Null Proof iPad screenshot 2 — Discover 7 Hidden Symbols." loading="lazy"></a>
-      <figcaption>02 · Discover 7 Hidden Symbols</figcaption>
+      <a href="presskit/screenshots/ipad-02-discover-7-hidden-symbols.jpg?v=2" target="_blank" rel="noopener" data-caption="iPad 13&quot; · 02 — Discover 7 Hidden Symbols."><img src="presskit/screenshots/ipad-02-discover-7-hidden-symbols.jpg?v=2" alt="Null Proof iPad screenshot 2 — Discover 7 Hidden Symbols." loading="lazy"></a>
+      <figcaption>02 · Discover 7 Hidden Symbols.</figcaption>
     </figure>
     <figure class="asset-card">
-      <a href="presskit/screenshots/ipad-03-solver-verified-zero-guesswork.jpg" target="_blank" rel="noopener" data-caption="iPad 13&quot; · 03 — Solver-Verified. Zero Guesswork."><img src="presskit/screenshots/ipad-03-solver-verified-zero-guesswork.jpg" alt="Null Proof iPad screenshot 3 — Solver-Verified. Zero Guesswork." loading="lazy"></a>
+      <a href="presskit/screenshots/ipad-03-solver-verified-zero-guesswork.jpg?v=2" target="_blank" rel="noopener" data-caption="iPad 13&quot; · 03 — Solver-Verified. Zero Guesswork."><img src="presskit/screenshots/ipad-03-solver-verified-zero-guesswork.jpg?v=2" alt="Null Proof iPad screenshot 3 — Solver-Verified. Zero Guesswork." loading="lazy"></a>
       <figcaption>03 · Solver-Verified. Zero Guesswork.</figcaption>
     </figure>
     <figure class="asset-card">
-      <a href="presskit/screenshots/ipad-04-write-your-own-rulebook.jpg" target="_blank" rel="noopener" data-caption="iPad 13&quot; · 04 — Write Your Own Rulebook"><img src="presskit/screenshots/ipad-04-write-your-own-rulebook.jpg" alt="Null Proof iPad screenshot 4 — Write Your Own Rulebook." loading="lazy"></a>
-      <figcaption>04 · Write Your Own Rulebook</figcaption>
+      <a href="presskit/screenshots/ipad-04-write-your-own-rulebook.jpg?v=2" target="_blank" rel="noopener" data-caption="iPad 13&quot; · 04 — Write Your Own Rulebook."><img src="presskit/screenshots/ipad-04-write-your-own-rulebook.jpg?v=2" alt="Null Proof iPad screenshot 4 — Write Your Own Rulebook." loading="lazy"></a>
+      <figcaption>04 · Write Your Own Rulebook.</figcaption>
     </figure>
     <figure class="asset-card">
-      <a href="presskit/screenshots/ipad-05-75-handcrafted-proofs.jpg" target="_blank" rel="noopener" data-caption="iPad 13&quot; · 05 — 75 Handcrafted Proofs"><img src="presskit/screenshots/ipad-05-75-handcrafted-proofs.jpg" alt="Null Proof iPad screenshot 5 — 75 Handcrafted Proofs." loading="lazy"></a>
-      <figcaption>05 · 75 Handcrafted Proofs</figcaption>
+      <a href="presskit/screenshots/ipad-05-75-handcrafted-proofs.jpg?v=2" target="_blank" rel="noopener" data-caption="iPad 13&quot; · 05 — 75 Handcrafted Logic Proofs."><img src="presskit/screenshots/ipad-05-75-handcrafted-proofs.jpg?v=2" alt="Null Proof iPad screenshot 5 — 75 Handcrafted Logic Proofs." loading="lazy"></a>
+      <figcaption>05 · 75 Handcrafted Logic Proofs.</figcaption>
     </figure>
     <figure class="asset-card">
-      <a href="presskit/screenshots/ipad-06-no-ads-no-hints.jpg" target="_blank" rel="noopener" data-caption="iPad 13&quot; · 06 — No Ads. No Hints. Ever."><img src="presskit/screenshots/ipad-06-no-ads-no-hints.jpg" alt="Null Proof iPad screenshot 6 — No Ads. No Hints. Ever." loading="lazy"></a>
-      <figcaption>06 · No Ads. No Hints. Ever.</figcaption>
+      <a href="presskit/screenshots/ipad-06-hardcore-or-standard-mode.jpg?v=2" target="_blank" rel="noopener" data-caption="iPad 13&quot; · 06 — Hardcore or Standard Mode."><img src="presskit/screenshots/ipad-06-hardcore-or-standard-mode.jpg?v=2" alt="Null Proof iPad screenshot 6 — Hardcore or Standard Mode." loading="lazy"></a>
+      <figcaption>06 · Hardcore or Standard Mode.</figcaption>
+    </figure>
+    <figure class="asset-card">
+      <a href="presskit/screenshots/ipad-07-no-ads-no-hints.jpg?v=2" target="_blank" rel="noopener" data-caption="iPad 13&quot; · 07 — No Ads. No Hints. One-Time Unlock."><img src="presskit/screenshots/ipad-07-no-ads-no-hints.jpg?v=2" alt="Null Proof iPad screenshot 7 — No Ads. No Hints. One-Time Unlock." loading="lazy"></a>
+      <figcaption>07 · No Ads. No Hints. One-Time Unlock.</figcaption>
+    </figure>
+    <figure class="asset-card">
+      <a href="presskit/screenshots/ipad-08-start-chapter-i-free.jpg?v=2" target="_blank" rel="noopener" data-caption="iPad 13&quot; · 08 — Start Chapter I Free Today."><img src="presskit/screenshots/ipad-08-start-chapter-i-free.jpg?v=2" alt="Null Proof iPad screenshot 8 — Start Chapter I Free Today." loading="lazy"></a>
+      <figcaption>08 · Start Chapter I Free Today.</figcaption>
     </figure>
   </div>
 
-  <footer>
-    <span>NULL PROOF</span>
-    <span>·</span>
-    <a href="index.html">HOME</a>
-    <span>·</span>
-    <a href="privacy.html">PRIVACY</a>
-    <span>·</span>
-    <a href="support.html">SUPPORT</a>
+  <footer class="site-footer">
+    <div class="footer-links">
+      <span>NULL PROOF</span>
+      <span>·</span>
+      <a href="index.html">Home</a>
+      <span>·</span>
+      <a href="press.html">Press Kit</a>
+      <span>·</span>
+      <a href="privacy.html">Privacy</a>
+      <span>·</span>
+      <a href="support.html">Support</a>
+      <span>·</span>
+      <a href="mailto:qbapolak@gmail.com">Contact</a>
+    </div>
+    <span class="footer-note">Zero ads · Zero tracking · Zero third-party SDKs</span>
   </footer>
 </main>
 
